@@ -1,1 +1,1 @@
-# personal-heallth-chatbot
+# personal-health-chatbot
